@@ -1,0 +1,183 @@
+body {
+    padding-top: 56px;
+}
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+.social-icons{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.social-icons a {
+    color: white;
+    margin: 0 10px;
+    font-size: 1.5rem;
+}
+footer p{
+    color:white;
+    text-align: center;
+}
+.testimonial {
+    background-color: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+iframe {
+    width: 100%;
+    border: 0;
+    height: 350px;
+}
+.marquee {
+overflow: hidden;
+position: relative;
+}
+.marquee-content {
+display: flex;
+animation: marquee 30s linear infinite;
+}
+.marquee-content img {
+max-height: 50px;
+object-fit: contain;
+}
+
+
+@keyframes marquee {
+0% {
+    transform: translateX(0%);
+}
+100% {
+    transform: translateX(-50%);
+}
+}
+/* Esta regla de CSS se utiliza para modificar tamaño imágenes en contenedor section  */
+.carousel-inner .carousel-item img{
+    height: 80vh;
+    width: 90vw;
+}
+
+
+/* Estilos personalizados para mejorar el diseño New Ofertas PC*/
+        .card-oferta {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+        .card-oferta:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+        }
+        .badge-descuento {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            z-index: 10;
+            padding: 8px 12px;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+        .precio-anterior {
+            text-decoration: line-through;
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
+        .precio-actual {
+            color: #dc3545;
+            font-weight: bold;
+            font-size: 1.4rem;
+        }
+        /* Estilos del formulario de inicio de sesión */
+.login-page {
+    min-height: 100vh;
+    padding-top: 0;
+    background: linear-gradient(135deg, #101828 0%, #253b6a 55%, #7a4dca 100%);
+}
+
+.login-container {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+}
+
+.login-card {
+    width: min(100%, 420px);
+    padding: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 24px 60px rgba(7, 12, 32, 0.35);
+}
+
+.login-card h1 {
+    margin-bottom: 8px;
+    text-align: center;
+    color: #202b43;
+    font-size: 1.75rem;
+    font-weight: 800;
+}
+
+.login-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 18px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #e9efff;
+    font-size: 1.8rem;
+}
+
+.login-subtitle {
+    margin-bottom: 28px;
+    text-align: center;
+    color: #6c757d;
+}
+
+.login-card .form-label {
+    color: #344054;
+    font-weight: 600;
+}
+
+.login-card .form-control {
+    min-height: 48px;
+    border: 1px solid #ccd4e0;
+    border-radius: 10px;
+    padding: 10px 14px;
+}
+
+.login-card .form-control:focus {
+    border-color: #6c63ff;
+    box-shadow: 0 0 0 4px rgba(108, 99, 255, 0.14);
+}
+
+.login-card .form-check-input:checked {
+    border-color: #6c63ff;
+    background-color: #6c63ff;
+}
+
+.login-button {
+    width: 100%;
+    min-height: 48px;
+    border: 0;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #5b50d6, #7868ef);
+    color: #fff;
+    font-weight: 700;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-button:hover {
+    background: linear-gradient(90deg, #4e44c4, #6858df);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(91, 80, 214, 0.28);
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 28px 22px;
+    }
+}
